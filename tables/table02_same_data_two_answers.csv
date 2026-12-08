@@ -1,0 +1,7 @@
+Question,Frequentist answer,Bayesian answer (flat priors)
+How big is the observed difference?,+0.8 pp (+16% relative lift),+0.8 pp (+16% relative lift)
+Is the difference unusual if the pages perform the same?,p = 0.263; not significant at 0.05,Not the question this analysis asks
+What range of differences is plausible?,95% confidence interval: -0.60 to +2.20 pp,95% credible interval: -0.60 to +2.21 pp
+How likely is it that B is better than A?,Not directly answered,86.8%
+How likely is a relative lift above 10%?,Not directly answered,65.3%
+Expected cost of picking the wrong page,Not directly answered,"Choose B: 4.8 conversions per 10,000 visitors; choose A: 84.7"

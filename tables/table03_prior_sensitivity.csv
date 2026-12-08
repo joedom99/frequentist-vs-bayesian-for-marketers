@@ -1,0 +1,4 @@
+Prior,Reason,Prior on the difference,Worth about,Posterior difference,P(B better),P(lift > 10%)
+Flat,No prior information,Effectively flat,Under 1 visitor,+0.80 pp,86.9%,66.3%
+Skeptical,Most page changes move conversion by less than about 2 pp,"+0.0 pp, SD 1.0 pp",950 visitors per page,+0.53 pp,81.9%,52.0%
+Optimistic,Similar redesigns usually gained about 1 pp,"+1.0 pp, SD 1.0 pp",950 visitors per page,+0.87 pp,93.2%,73.6%

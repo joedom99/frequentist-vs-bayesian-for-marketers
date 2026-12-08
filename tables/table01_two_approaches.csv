@@ -1,0 +1,7 @@
+Question,Frequentist,Bayesian
+What probability means,Long-run behavior of a repeatable random process,"Uncertainty about unknown quantities, given a model, prior information, and data"
+The unknown conversion rate,A fixed value; methods are judged by how often they capture it,Described with a probability distribution that updates with data
+How uncertainty is reported,Confidence intervals and p-values,Credible intervals and posterior probabilities
+Role of prior information,"Used in study design, not as a formal input to the analysis",Built in explicitly through a prior distribution
+Main strength,Well-understood long-run error rates,Direct probability statements about the quantities you care about
+Main limitation,Results are easy to misinterpret,Results depend partly on the prior you choose

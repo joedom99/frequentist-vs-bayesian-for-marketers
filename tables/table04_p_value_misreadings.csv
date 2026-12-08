@@ -1,0 +1,7 @@
+Statement,Correct?,What's actually true
+p = 0.26 means a 26% chance the pages perform the same,No,A p-value assumes no difference and asks how unusual the data are. It isn't the probability of any hypothesis.
+p = 0.26 means a 74% chance B is better,No,The probability that B is better is a Bayesian question with its own answer (Section 5).
+Not significant means there's no difference,No,The confidence interval runs from -0.6 to +2.2 pp. A real gain of 2 pp is still plausible.
+Significant means the effect is large or important,No,"With enough visitors, a tiny effect becomes significant (Figure 9). Size and business value need separate checks."
+p is how often you'd see a gap this large if there were no real difference,Yes,"That's the definition, assuming the test's model is reasonable."
+A p-value alone tells you whether to launch,No,"A launch decision also needs the size of the effect, its uncertainty, and the costs."

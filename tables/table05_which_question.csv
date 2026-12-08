@@ -1,0 +1,7 @@
+Marketing question,Frequentist approach,Bayesian approach,Watch out for
+Is the difference more than noise?,Hypothesis test and p-value,Posterior probability under a stated model and prior,A p-value isn't the probability that a hypothesis is true
+How uncertain is the lift?,Confidence interval,Credible interval,Label percentage points vs. relative lift; similar numbers can mean different things
+How likely is B to beat A?,Not directly answered by a p-value,Posterior probability that B is better,Better isn't the same as meaningfully better
+Is the change worth making?,"Effect size, confidence interval, and costs",Expected loss or expected value,Statistical significance isn't business value
+How should past tests count?,Inform the design and sample size,Build them into the prior,Ignoring history and overconfident priors both mislead
+When can we stop the test?,A fixed sample size or a sequential design,A decision rule set in advance and checked for error rates,Stopping at the first good result inflates false winners
