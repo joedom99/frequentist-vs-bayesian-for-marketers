@@ -9,7 +9,7 @@
 ![Method: Statistical Inference](https://img.shields.io/badge/Method-Statistical%20Inference-f58235)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Companion notebook for the Marketing Data Science article **"Frequentist vs. Bayesian Statistics: Two Ways to Think About Uncertainty."**
+Companion notebook for the Marketing Data Science article [**"Frequentist vs. Bayesian Statistics: Two Ways to Think About Uncertainty."**](https://blog.marketingdatascience.ai/frequentist-vs-bayesian-statistics-two-ways-to-think-about-uncertainty-072eba355232)
 
 ![Same numbers, different meanings](figures/fig06_intervals_and_posterior.png)
 
